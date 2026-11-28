@@ -10,7 +10,7 @@ Get `scud.zip` from [Releases](../../releases/latest).
 
 ## Bring your own ROMs
 
-WiiRevs doesn't include or link to any game ROMs. You need the game's ROM files, as a MAME set, dumped from a board you own.
+WiiRevs doesn't include or link to any game ROMs. You need the game's ROM files, as MAME's `scud` set (40 files), dumped from a board you own. [ROMS.md](ROMS.md) lists them with their checksums.
 
 ## Install
 
