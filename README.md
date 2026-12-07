@@ -17,7 +17,7 @@ WiiRevs doesn't include or link to any game ROMs. You need the game's ROM files,
 1. You need a Wii with the [Homebrew Channel](https://wiibrew.org/wiki/Homebrew_Channel) and a FAT32 SD card. [Wii Hacks Guide](https://wii.hacks.guide) explains how.
 2. Unzip `scud.zip` to the root of the SD card. That gives you `apps/scud/`.
 3. Copy your ROM files into `sd:/wiirevs/scud/`.
-4. Start Scud Race from the Homebrew Channel.
+4. Start Scud Race from the Homebrew Channel. The first start takes about 45 seconds while it prepares the game's files (as `scud.rpk`, 61 MB, in the game's folder), so leave room for that on the card. After that it starts straight away.
 
 No room on the card? The game's folder can go on a USB drive instead, as `usb1:/wiirevs/scud/` (the app stays on the SD card). When both have it, the SD card's is used.
 
